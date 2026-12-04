@@ -1,0 +1,7 @@
+services:
+  app:
+    image: iib0011/omni-tools@sha256:99e21d937dbe5ff86f00ac06ce17b5507a81911fa8d781f9b244b4067350e1a7
+    ports:
+      - "80"
+    volumes:
+    restart: unless-stopped
